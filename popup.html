@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Scanner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>URL Scanner</h1>
+      <p class="subtitle">Check URLs for security threats</p>
+    </header>
+
+    <div class="scan-section">
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="urlInput" 
+          placeholder="Enter URL to scan or click 'Scan Current Page'"
+          autocomplete="off"
+        >
+        <button id="scanBtn" class="btn btn-primary">
+          Scan URL
+        </button>
+      </div>
+      
+      <button id="scanCurrentPageBtn" class="btn btn-secondary">
+        Scan Current Page URLs
+      </button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Scanning URL...</p>
+    </div>
+
+    <div id="results" class="results hidden">
+      <h2>Scan Results</h2>
+      <div id="resultsContainer"></div>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="scanHistory" class="history">
+      <h3>Recent Scans</h3>
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
+
+
+
